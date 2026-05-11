@@ -17,9 +17,8 @@ Currently learning React Native, Expo, Firebase, and modern mobile app developme
 - Html & CSS
 
 ## Fun Facts
-- Gaming Addict
-- Does a lot of arts, music, and instruments
 - I enjoy designing app concepts
-- Interested in tech startups
-- Love learning through building projects
-- Goal: publish my own app
+- Interested in tech startups and loves learning through building projects
+- Hobbies: Drawing, Painting, Piano, and Guitar
+- Anime and Gaming Addict
+- Goal: become an app developer and publish my own
