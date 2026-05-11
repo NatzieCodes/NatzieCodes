@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey there!👋
 
-<!--
-**NatzieCodes/NatzieCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Natzie, an aspiring app developer and a Computer Science Freshman at University of the East 🇵🇭
 
-Here are some ideas to get you started:
+An INFP person, I enjoy doing things alone, diving into my own world, and turning ideas into creations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning React Native, Expo, Firebase, and modern mobile app development.
+
+## Tech Stack
+- React Native
+- Expo
+- TypeScript
+- Firebase
+- Git & GitHub
+- Python
+- Java
+- Html & CSS
+
+## Fun Facts
+- Gaming Addict
+- Does a lot of arts, music, and instruments
+- I enjoy designing app concepts
+- Interested in tech startups
+- Love learning through building projects
+- Goal: publish my own app
